@@ -1,0 +1,8 @@
+myenv/
+venv/
+__pycache__/
+*.csv
+*.pkl
+*.json
+db.sqlite3
+.env
